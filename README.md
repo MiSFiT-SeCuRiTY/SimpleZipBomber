@@ -25,7 +25,15 @@
 
 > 💡 Single portable `.exe`. Copy it anywhere and run.
 
+---
 
+## 🎥 Tutorial (Click to Watch on YouTube)
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=3kt5lWaDxk0">
+    <img src="https://img.youtube.com/vi/3kt5lWaDxk0/maxresdefault.jpg" width="800" alt="SaveSweep Tutorial">
+  </a>
+</p>
 
 
 ---
