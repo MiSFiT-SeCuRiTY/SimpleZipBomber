@@ -27,7 +27,43 @@
 
 
 
+---
 
+## 📸 Screenshots
+
+<details>
+<summary><b>🖥️ Click to view — Main Window</b></summary>
+<br/>
+
+![SimpleZipBomber Main Window](images/main-window.png)
+
+</details>
+
+<details>
+<summary><b>⚙️ Click to view — Configuration Window</b></summary>
+<br/>
+
+![SimpleZipBomber Configuration](images/configuration-window.png)
+
+</details>
+
+<details>
+<summary><b>📐 Click to view — Target Size & Units (Bytes → Yottabytes)</b></summary>
+<br/>
+
+![Target Size and Units](images/target-size.png)
+
+</details>
+
+<details>
+<summary><b>👤 Click to view — Profile Management</b></summary>
+<br/>
+
+![Profile Management](images/profile-management.png)
+
+</details>
+
+---
 
 
 ---
