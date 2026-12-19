@@ -1,5 +1,6 @@
 <div align="center">
-
+<img width="900" height="400" alt="zzzzzzp-0" src="https://github.com/user-attachments/assets/2efe0cb6-098a-41fa-9f65-40dc053af1a6" />
+  
 # 📦 SimpleZipBomber
 
 ### ⚡ The tiny, fast Windows ZIP archive test-data generator
