@@ -27,19 +27,7 @@
 
 
 
----
 
-## 📸 Screenshot
-
-<details>
-<summary><b>🖥️ Click to view — SimpleZipBomber Main Window</b></summary>
-<br/>
-
-![SimpleZipBomber Main Window](<img width="380" height="272" alt="Screenshot 2026-12-20 015945" src="https://github.com/user-attachments/assets/f59ce146-d86b-435b-979b-4ab81c379320" />)
-
-</details>
-
----
 
 
 ---
